@@ -9,7 +9,6 @@ import { deleteFavorite } from "../../api/favorites/delete-favorite";
 import { getFavorites } from "../../api/favorites/get-favorites";
 import { getMovieDetail } from "../../api/movies/get-movie-detail";
 import { getMe } from "../../api/members/me";
-import MovieGrid from "@/components/movies/movie-grid";
 
 export function ViewProfilePage() {
   const queryClient = useQueryClient();
